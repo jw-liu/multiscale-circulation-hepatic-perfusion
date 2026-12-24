@@ -10,12 +10,9 @@ Jiawei Liu, Hideki Katagiri, and Hiroshi Suito
 
 The study develops a closed-loop multiscale model of whole-body blood circulation incorporating the arterial, venous, and portal venous systems. A multicore parallel algorithm accelerates the computation of periodic hemodynamic solutions. The whole-body model is further extended to investigate spatial hepatic perfusion through a vascular network with dual blood supply from the portal vein and hepatic artery.
 
-<!-- Upload Figures/Overview.png before uncommenting the following image. -->
-
-<!--
 ![Overview of the computational framework](Figures/Overview.png)
+
 *Overview of the multiscale circulation framework, parallel computation, and spatial hepatic perfusion model.*
--->
 
 ## Supplementary Videos
 
