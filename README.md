@@ -1,6 +1,6 @@
-# Multiscale Circulation and Hepatic Perfusion
+# Multiscale Whole-Body Circulation and Spatial Hepatic Perfusion
 
-Supplementary computational results and visualizations for the manuscript:
+Supplementary visualizations for the manuscript:
 
 **A multicore parallel algorithm for multiscale modelling of an entire human blood circulation network with spatial hepatic perfusion**
 
@@ -8,20 +8,29 @@ Jiawei Liu, Hideki Katagiri, and Hiroshi Suito
 
 ## Overview
 
-This study develops a closed-loop multiscale model of the entire human blood circulation network, explicitly incorporating the portal venous system. A multicore parallel algorithm achieves up to 17-fold speedup on 24 CPU cores. The whole-body model is further extended to investigate spatial hepatic perfusion in a vascular network with dual blood supply through the portal vein and hepatic artery.
+The study develops a closed-loop multiscale model of whole-body blood circulation incorporating the arterial, venous, and portal venous systems. A multicore parallel algorithm accelerates the computation of periodic hemodynamic solutions. The whole-body model is further extended to investigate spatial hepatic perfusion through a vascular network with dual blood supply from the portal vein and hepatic artery.
+
+<!-- Upload Figures/Overview.png before uncommenting the following image. -->
+
+<!--
+![Overview of the computational framework](Figures/Overview.png)
+*Overview of the multiscale circulation framework, parallel computation, and spatial hepatic perfusion model.*
+-->
 
 ## Supplementary Videos
 
-Supplementary visualizations are being prepared. Links will be added as the materials become available.
+### Video S1. Whole-body blood circulation
 
-### S1. Whole-body circulation
+Visualization of time-dependent blood flow throughout the whole-body vascular network, including the arterial, venous, and portal venous systems, over the cardiac cycle.
 
-Time-dependent hemodynamics in the arterial, venous, and portal venous systems.
+<!-- After uploading the video to a GitHub Release, replace VIDEO_S1_URL with its actual URL and uncomment the following line. -->
 
-### S2. Spatial hepatic circulation
+<!-- [Watch Video S1](VIDEO_S1_URL) -->
 
-Visualization of blood flow in the portal and hepatic venous networks and distributed hepatic arterial supply.
+### Video S2. Spatial hepatic blood flow
 
-### S3. Regional hepatic perfusion under heterogeneous resistance
+Visualization of time-dependent blood flow within the spatial hepatic vascular network, illustrating the dual blood supply through the portal vein and hepatic artery and venous drainage through the hepatic veins.
 
-Comparison of regional perfusion patterns under uniform and focal increases in hepatic vascular resistance.
+<!-- After uploading the video to a GitHub Release, replace VIDEO_S2_URL with its actual URL and uncomment the following line. -->
+
+<!-- [Watch Video S2](VIDEO_S2_URL) -->
