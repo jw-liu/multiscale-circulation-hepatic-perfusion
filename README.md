@@ -28,7 +28,9 @@ https://github.com/user-attachments/assets/18899791-4ac8-4fcf-a8ce-3b2626f40ba3
 
 Visualization of blood flow within the spatial hepatic vascular network, illustrating the contributions of portal venous and hepatic arterial inflows.
 
-https://github.com/user-attachments/assets/3800a1f1-4b80-429e-bb3a-fb68bc48452c
+https://github.com/user-attachments/assets/84413eab-8231-4621-a707-43d65d03de65
+
+
 
 
 
