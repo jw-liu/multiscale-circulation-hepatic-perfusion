@@ -18,16 +18,18 @@ The study develops a closed-loop multiscale model of whole-body blood circulatio
 
 ### Video S1. Whole-body blood circulation
 
-Visualization of time-dependent blood flow throughout the whole-body vascular network, including the arterial, venous, and portal venous systems, over the cardiac cycle.
+Visualization of time-dependent blood flow in the arterial, portal venous, and venous systems over the cardiac cycle.
 
-<!-- After uploading the video to a GitHub Release, replace VIDEO_S1_URL with its actual URL and uncomment the following line. -->
 
-<!-- [Watch Video S1](VIDEO_S1_URL) -->
+https://github.com/user-attachments/assets/18899791-4ac8-4fcf-a8ce-3b2626f40ba3
+
 
 ### Video S2. Spatial hepatic blood flow
 
-Visualization of time-dependent blood flow within the spatial hepatic vascular network, illustrating the dual blood supply through the portal vein and hepatic artery and venous drainage through the hepatic veins.
+Visualization of blood flow within the spatial hepatic vascular network, illustrating the contributions of portal venous and hepatic arterial inflows.
 
-<!-- After uploading the video to a GitHub Release, replace VIDEO_S2_URL with its actual URL and uncomment the following line. -->
+https://github.com/user-attachments/assets/3800a1f1-4b80-429e-bb3a-fb68bc48452c
 
-<!-- [Watch Video S2](VIDEO_S2_URL) -->
+
+
+
